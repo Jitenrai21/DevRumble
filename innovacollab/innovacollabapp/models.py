@@ -82,9 +82,9 @@ class UserProfile(models.Model):
     )
     phone_number = models.CharField(max_length=15, blank=True)
     age = models.PositiveIntegerField(blank=True, null=True)
-    # profile_picture = models.ImageField(
-    #     upload_to="profile_pictures/", blank=True, null=True
-    # )
+    profile_picture = models.ImageField(
+        upload_to="profile_pictures/", blank=True, null=True
+    )
     face_encoding = models.TextField(
         blank=True, null=True, help_text="Encoded face data for authentication"
     )
