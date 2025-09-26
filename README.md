@@ -5,20 +5,20 @@
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.2-purple.svg)](https://getbootstrap.com/)
 
-## 🚀 Project Overview
+## Project Overview
 
 InnovaCollab is a cutting-edge e-learning platform that combines traditional learning management with modern AI technologies. The platform features face recognition authentication, AI-powered chatbot assistance, and comprehensive study material management, providing an innovative and secure learning environment.
 
-### ✨ Key Features
+### Key Features
 
-- **🔐 Face Recognition Authentication**: Secure biometric login system using facial recognition
-- **🤖 AI-Powered Chatbot**: Integrated Google Gemini AI assistant for instant help
-- **📚 Study Materials Management**: Upload, organize, and share learning resources
-- **🏫 Room-Based Learning**: Structured learning environments with enrollment system
-- **💳 Payment Integration**: Free and premium enrollment options
-- **📱 Responsive Design**: Modern, professional UI with smooth animations
-- **🔒 Multi-Factor Authentication**: Enhanced security with traditional and biometric auth
-- **📊 Progress Tracking**: User profiles and learning analytics
+- **Face Recognition Authentication**: Secure biometric login system using facial recognition
+- **AI-Powered Chatbot**: Integrated Google Gemini AI assistant for instant help
+- **Study Materials Management**: Upload, organize, and share learning resources
+- **Room-Based Learning**: Structured learning environments with enrollment system
+- **Payment Integration**: Free and premium enrollment options
+- **Responsive Design**: Modern, professional UI with smooth animations
+- **Multi-Factor Authentication**: Enhanced security with traditional and biometric auth
+- **Progress Tracking**: User profiles and learning analytics
 
 ## 🛠️ Technology Stack
 
